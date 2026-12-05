@@ -1,0 +1,92 @@
+/* Reviewed with ui-ux-pro-max. Applies only to the isolated Estación design. */
+html[data-design=estacion]{--bg:#f5f6f8;--surface:#fff;--surface2:#f3f4f7;--border:#dce0e8;--text:#202735;--muted:#596477;--green:#6548a3!important;--green-soft:#eee9f7!important;--radius:18px;--shadow:0 2px 5px #1c263008;--amber:#80580e;--amber-soft:#fff5de;--blue:#1d689d;--space-section:28px;--space-card:24px;color-scheme:light}
+html[data-design=estacion][data-theme=dark]{--bg:#151820;--surface:#1e232e;--surface2:#272d3a;--border:#414b5e;--text:#edf0f6;--muted:#bac3d2;--green:#c8b6f0!important;--green-soft:#39304e!important;--amber:#f1ce88;--amber-soft:#3a3022;--blue:#8dcaef;color-scheme:dark}
+html[data-design=estacion] body{font:16px/1.5 'Segoe UI',system-ui,sans-serif;letter-spacing:0;background:var(--bg)}
+html[data-design=estacion] .view{max-width:1440px;padding:32px 36px 40px}
+html[data-design=estacion] .view.enter>*{animation:none}
+html[data-design=estacion] h1,html[data-design=estacion] h2,html[data-design=estacion] h3{font-family:inherit;letter-spacing:-.025em}
+html[data-design=estacion] h1{font-size:32px;font-weight:650;line-height:1.2}
+html[data-design=estacion] h2{font-size:17px;font-weight:650}
+html[data-design=estacion] .grid{gap:20px}
+html[data-design=estacion] .card,html[data-design=estacion][data-cards=bold] .card{border:1px solid var(--border);border-radius:18px;padding:24px;background:var(--surface);box-shadow:var(--shadow)}
+html[data-design=estacion] .topbar{background:var(--surface);backdrop-filter:none;min-height:72px;padding:14px 36px;gap:12px}
+html[data-design=estacion] .topbar .input{border-radius:10px;min-height:42px;font-size:14px;font-weight:600}
+html[data-design=estacion] #lastUpdate{font-size:12px}
+.module-picker{display:flex;align-items:center;gap:8px;min-width:0}.module-picker label{font-size:12px;font-weight:600;color:var(--muted)}.module-picker select{min-width:150px;max-width:220px}
+html[data-design=estacion] .badge{font-size:12px;font-weight:600;padding:6px 10px}
+html[data-design=estacion] .btn{min-height:44px;font-size:14px;font-weight:600;border-radius:10px;padding:10px 16px;transition:background .16s,border-color .16s;color:var(--text);transform:none}
+html[data-design=estacion] .btn.primary{background:var(--green);color:#fff;border-color:var(--green)}
+html[data-design=estacion][data-theme=dark] .btn.primary{color:#201830}
+html[data-design=estacion] .btn.icon{width:42px;padding:10px;border-radius:12px}
+html[data-design=estacion] .btn:hover{border-color:var(--green)}
+html[data-design=estacion] .input{font-size:16px;border-radius:10px;min-height:44px}
+html[data-design=estacion] .small{font-size:13px}
+html[data-design=estacion] .page-title{margin-bottom:24px;align-items:center}
+html[data-design=estacion] .page-title p{font-size:14px;margin-top:7px}
+html[data-design=estacion] .workspace-heading{display:flex;justify-content:space-between;gap:24px;align-items:center;margin:0 0 24px}
+html[data-design=estacion] .workspace-heading .eyebrow{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:8px}
+html[data-design=estacion] .workspace-heading p{font-size:14px;color:var(--muted);margin:8px 0 0}
+html[data-design=estacion] .workspace-heading .btn{flex-shrink:0;background:var(--surface)}
+html[data-design=estacion] .freshness{display:flex;align-items:center;gap:10px;border:1px solid #dfca9a;background:var(--amber-soft);border-radius:12px;color:var(--amber);padding:12px 16px;font-size:14px;margin-bottom:24px}
+html[data-design=estacion] #d-stats{gap:16px;margin-bottom:28px}
+html[data-design=estacion] #d-stats>.mini{background:var(--surface);border:1px solid var(--border);padding:20px;border-radius:16px;position:relative;box-shadow:var(--shadow);min-width:0}
+html[data-design=estacion] .mini .lbl{font-size:13px;color:var(--muted);font-weight:500}
+.metric-icon,.metric-caption{display:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+html[data-design=estacion] .chart-data{margin-top:16px;font-size:12px;color:var(--muted)}html[data-design=estacion] .chart-data summary{cursor:pointer;min-height:44px;display:flex;align-items:center;text-decoration:underline}html[data-design=estacion] .table-scroll{overflow:auto}
+html[data-design=estacion] .map-review-placeholder{flex:1;margin-top:18px;min-height:310px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--surface2);border:1px dashed var(--border);border-radius:14px;padding:24px;text-align:center;gap:12px}
+html[data-design=estacion] .map-review-placeholder strong{font-size:15px}html[data-design=estacion] .map-review-placeholder p{font-size:12px;color:var(--muted);max-width:230px;margin:0}
+html[data-design=estacion] .mini .v{font:600 28px/1.3 'Segoe UI',system-ui,sans-serif;font-variant-numeric:tabular-nums;margin-top:12px;letter-spacing:-.045em}
+html[data-design=estacion] #d-stats .metric-icon{display:flex;width:32px;height:32px;color:var(--green);margin-bottom:16px}
+html[data-design=estacion] #d-stats .metric-icon svg{width:25px;height:25px;stroke-width:1.6}
+html[data-design=estacion] #d-stats .metric-caption{display:block;font-size:12px;color:var(--muted);margin-top:5px}
+html[data-design=estacion] .dashboard-content{grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);gap:24px;align-items:stretch;margin-top:0}
+html[data-design=estacion] .dashboard-content>.span2{grid-column:auto}
+html[data-design=estacion] .dashboard-content .row.between>a{font-size:13px;font-weight:600;text-decoration:none;min-height:36px;display:flex;align-items:center}
+html[data-design=estacion] .dashboard-content [data-value=lastDate]{font-size:12px;margin:6px 0 20px}
+html[data-design=estacion] .dashboard-content .grid.g2.mb{display:none}
+html[data-design=estacion] .chart-note{font-size:12px;color:var(--muted);margin:0 0 16px}
+html[data-design=estacion] #d-chart{min-height:270px}
+html[data-design=estacion] .trend-section+.trend-section{margin-top:18px;padding-top:16px;border-top:1px solid var(--border)}
+html[data-design=estacion] .trend-section h3{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:8px}
+html[data-design=estacion] .trend-section .legend{display:none}
+html[data-design=estacion] .trend-section svg{max-height:160px}
+html[data-design=estacion] .gps-minimap{margin-top:18px;border-radius:14px;min-height:310px;border:0}
+html[data-design=estacion] .section-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:32px 0 16px}
+html[data-design=estacion] .section-heading a{font-size:13px;font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
+html[data-design=estacion] #d-zonas{gap:20px!important;margin-top:0;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))!important}
+html[data-design=estacion] .zone-card{border-top:1px solid var(--border)!important;padding:24px;border-radius:18px;box-shadow:var(--shadow)}
+html[data-design=estacion] .zone-symbol{border-radius:12px;background:var(--surface2);color:var(--green)}
+html[data-design=estacion] .zone-eyebrow{font-size:11px;letter-spacing:.04em}
+html[data-design=estacion] .zone-heading h3{font-size:18px}
+html[data-design=estacion] .zone-status{font-size:11px;border-radius:7px}
+html[data-design=estacion] .zone-label{font-size:13px}
+html[data-design=estacion] .zone-number{font:600 40px/1.25 'Segoe UI',sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+html[data-design=estacion] .zone-temperature{border-radius:12px}
+html[data-design=estacion] .zone-updated{font-size:12px;margin:16px 0 20px}
+html[data-design=estacion] .zone-calibration{font-size:12px}
+html[data-design=estacion] .zone-action{font-size:13px;border-radius:9px;min-height:44px}
+html[data-design=estacion] .callout{border-radius:12px;font-size:14px}
+html[data-design=estacion] .mini{border-radius:12px}
+html[data-design=estacion] a:focus-visible,html[data-design=estacion] button:focus-visible,html[data-design=estacion] input:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+html[data-design=estacion] .skip-link{position:fixed;top:8px;left:16px;z-index:2000;background:var(--surface);color:var(--text);padding:12px;transform:translateY(-160%)}
+html[data-design=estacion] .skip-link:focus{transform:none}
+@media(min-width:901px){
+html[data-design=estacion][data-nav=rail] .sidebar{width:208px;background:#202432;color:#e8eaf2;border:0;padding:10px 12px}
+html[data-design=estacion][data-nav=rail] .brand{padding:20px 10px 32px;justify-content:flex-start;gap:10px}
+html[data-design=estacion][data-nav=rail] .brand>div{display:block}
+html[data-design=estacion] .brand strong{font-size:18px;font-weight:600;color:#f8f9ff}
+html[data-design=estacion] .brand small{color:#b1bacb;font-size:11px;margin-top:2px}
+html[data-design=estacion] .logo{width:34px;height:34px;flex-shrink:0;background:transparent;border-radius:11px}
+html[data-design=estacion] .logo img{width:34px;height:34px}
+html[data-design=estacion][data-nav=rail] nav{padding:0;gap:8px}
+html[data-design=estacion][data-nav=rail] nav a{flex-direction:row;text-align:left;font-size:14px;gap:12px;padding:12px 14px;min-height:48px;color:#c0c7d6;border-radius:10px}
+html[data-design=estacion][data-nav=rail] nav a svg{width:20px;height:20px;stroke-width:1.7}
+html[data-design=estacion][data-nav=rail] nav a.active{background:#3a334e;color:#f1eafe;font-weight:600}
+html[data-design=estacion][data-nav=rail] nav a:hover{background:#303647;color:#fff}
+html[data-design=estacion][data-nav=rail] .foot{display:block;margin-top:auto;padding:20px 12px;color:#a5afc1;font-size:11px}
+}
+@media(max-width:1200px){html[data-design=estacion] .view{padding:28px 24px}html[data-design=estacion] .topbar{padding:12px 24px}html[data-design=estacion] #d-stats{grid-template-columns:repeat(2,minmax(0,1fr))}html[data-design=estacion] .dashboard-content{grid-template-columns:minmax(0,1fr)}html[data-design=estacion] .gps-minimap{min-height:300px}}
+@media(max-width:900px){html[data-design=estacion] .brand strong{color:var(--text)}html[data-design=estacion] .brand small{color:var(--muted)}html[data-design=estacion] .sidebar{background:var(--surface)}html[data-design=estacion] .workspace-heading h1{font-size:28px}}
+@media(max-width:640px){html[data-design=estacion] .view{padding:24px 16px}html[data-design=estacion] .topbar{padding:12px 16px}html[data-design=estacion] .workspace-heading{align-items:flex-start;flex-direction:column;gap:16px}html[data-design=estacion] #d-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}html[data-design=estacion] #d-stats>.mini{padding:16px}html[data-design=estacion] .mini .v{font-size:24px}html[data-design=estacion] .mini .lbl{font-size:12px}html[data-design=estacion] .metric-caption{font-size:11px}html[data-design=estacion] .card{padding:20px}html[data-design=estacion] .freshness{font-size:13px}html[data-design=estacion] .section-heading{margin-top:28px}html[data-design=estacion] .section-heading h2{font-size:17px}html[data-design=estacion] .chart svg{min-height:110px}html[data-design=estacion] .workspace-heading .btn{align-self:flex-start}}
+@media(prefers-reduced-motion:reduce){html[data-design=estacion] *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

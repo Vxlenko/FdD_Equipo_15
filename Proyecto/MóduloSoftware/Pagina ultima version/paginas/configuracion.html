@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es" data-design="estacion" data-nav="rail" data-cards="bold" data-density="comfortable">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1a14">
+    <title>Configuracion · RIEGO IoT</title>
+    <link rel="icon" href="../assets/imagenes/logo.svg">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/paginas/components.css?v=20261102-release13">
+    <link rel="stylesheet" href="../css/paginas/station.css?v=20261102-release13">
+    <script>try{document.documentElement.dataset.theme=localStorage.getItem('riego.theme')||'light';}catch{document.documentElement.dataset.theme='light';}</script>
+  </head>
+  <body data-page="configuracion">
+    <div class="shell">
+      <div class="scrim" id="scrim"></div>
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <span class="logo" id="logo"></span>
+          <div>
+            <strong>RIEGO IoT</strong>
+            <small>Equipo 15 · UPCH</small>
+          </div>
+        </div>
+        <nav id="nav"></nav>
+        <p class="foot">Prototipo · FdD 2026-2</p>
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <button class="btn ghost icon only-mobile" id="menuBtn" aria-label="Menú"></button>
+          <select id="centralSel" class="input auto" aria-label="Central" hidden></select>
+          <span id="statusBadge" class="badge"></span>
+          <div class="spacer"></div>
+          <span class="muted small hide-sm" id="lastUpdate"></span>
+          <button class="btn ghost icon" id="refreshBtn" aria-label="Actualizar"></button>
+          <button class="btn ghost icon" id="themeBtn" aria-label="Cambiar tema"></button>
+        </header>
+        <main id="view" class="view">
+          <div class="page-title">
+            <div>
+              <h1>Configuración</h1>
+              <p>Centrales, módulos, parámetros y alertas.</p>
+            </div>
+          </div>
+          <div class="grid g2">
+            <section class="card">
+              <h2>Centrales</h2>
+              <div id="configCentrales">
+                <p>Esperando datos…</p>
+              </div>
+            </section>
+            <section class="card">
+              <h2>Módulos</h2>
+              <div id="configModulos">
+                <p>Esperando datos…</p>
+              </div>
+            </section>
+            <form class="card" id="alertForm">
+              <h2>Parámetros de alertas</h2>
+              <p class="muted small" style="margin:4px 0 12px">Guardados en este navegador. Las alertas se evalúan aquí con los datos reales; no hay notificaciones push ni correo.</p>
+              <div class="grid g2" style="gap:10px">
+                <div>
+                  <label class="f">Humedad suelo mín. %</label>
+                  <input class="input" type="number" name="humSueloMin" value="30" min="0" max="100">
+                </div>
+                <div>
+                  <label class="f">Humedad suelo máx. %</label>
+                  <input class="input" type="number" name="humSueloMax" value="90" min="0" max="100">
+                </div>
+                <div>
+                  <label class="f">Temp. ambiente máx. °C</label>
+                  <input class="input" type="number" name="tempAmbMax" value="38" step="0.5">
+                </div>
+                <div>
+                  <label class="f">Temp. suelo máx. °C</label>
+                  <input class="input" type="number" name="tempSueloMax" value="35" step="0.5">
+                </div>
+              </div>
+              <label class="row" style="margin:14px 0">
+                <span class="sw">
+                  <input type="checkbox" name="alertaOffline" checked>
+                  <i></i>
+                </span>
+                <span class="small">Alertar si la central o un módulo dejan de enviar datos</span>
+              </label>
+              <div class="row">
+                <button class="btn primary">Guardar</button>
+                <button type="button" class="btn" id="resetU">Restablecer</button>
+              </div>
+            </form>
+            <section class="card">
+              <h2>Alertas activas</h2>
+              <div id="configAlertas" class="alerts"></div>
+            </section>
+            <section class="card">
+              <h2>Red Wi-Fi</h2>
+              <p class="muted small">Cambia la red y la contraseña desde la configuración local de la central.</p>
+              <ol class="small">
+                <li>Conéctate a la red <b>RIEGO-CONFIG</b> cuando esté disponible.</li>
+                <li>Abre la configuración y elige tu nueva red Wi-Fi.</li>
+                <li>Guarda los cambios. La central se reiniciará para conectarse.</li>
+              </ol>
+              <a class="btn primary" href="http://192.168.4.1/" target="_blank" rel="noopener noreferrer">Abrir configuración Wi-Fi</a>
+              <p class="muted small">Disponible cuando la central activa su red de configuración. Si no aparece, el firmware actual no permite activar ese modo desde esta página.</p>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/modulos/config.js"></script>
+    <script src="../js/modulos/util.js"></script>
+    <script src="../js/ui/preferences.js"></script>
+    <script src="../js/modulos/api.js"></script>
+    <script src="../js/ui/navegacion.js"></script>
+    <script src="../js/paginas/configuracion.js"></script>
+    <script src="../js/ui/app.js"></script>
+  </body>
+</html>

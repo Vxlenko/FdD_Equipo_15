@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es" data-design="estacion" data-nav="rail" data-cards="bold" data-density="comfortable">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1a14">
+    <title>Módulos · RIEGO IoT</title>
+    <link rel="icon" href="../assets/imagenes/logo.svg">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/paginas/components.css?v=20261102-release13">
+    <link rel="stylesheet" href="../css/paginas/station.css?v=20261102-release13">
+    <script>try{document.documentElement.dataset.theme=localStorage.getItem('riego.theme')||'light';}catch{document.documentElement.dataset.theme='light';}</script>
+  </head>
+  <body data-page="modulos">
+    <div class="shell">
+      <div class="scrim" id="scrim"></div>
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <span class="logo" id="logo"></span>
+          <div>
+            <strong>RIEGO IoT</strong>
+            <small>Equipo 15 · UPCH</small>
+          </div>
+        </div>
+        <nav id="nav"></nav>
+        <p class="foot">Prototipo · FdD 2026-2</p>
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <button class="btn ghost icon only-mobile" id="menuBtn" aria-label="Menú"></button>
+          <select id="centralSel" class="input auto" aria-label="Central" hidden></select>
+          <span id="statusBadge" class="badge"></span>
+          <div class="spacer"></div>
+          <span class="muted small hide-sm" id="lastUpdate"></span>
+          <button class="btn ghost icon" id="refreshBtn" aria-label="Actualizar"></button>
+          <button class="btn ghost icon" id="themeBtn" aria-label="Cambiar tema"></button>
+        </header>
+        <main id="view" class="view">
+          <div class="page-title">
+            <div>
+              <h1>Módulos</h1>
+              <p>Organiza las zonas que quieres ver.</p>
+            </div>
+          </div>
+          <p class="muted small">La humedad del suelo aún no está calibrada.</p>
+          <div class="grid module-matrix" id="moduleCards"></div>
+          <dialog id="moduleDialog">
+            <h2>Agregar módulo a esta vista</h2>
+            <p class="muted small">Selecciona un módulo ya registrado. Los equipos nuevos aparecen cuando la central los registra.</p>
+            <label for="moduleChoice">Módulo disponible</label>
+            <select id="moduleChoice" class="input"></select>
+            <p id="moduleHelp" class="muted small"></p>
+            <div class="row mt">
+              <button class="btn primary" id="confirmModule">Añadir</button>
+              <button class="btn" id="closeModule">Cerrar</button>
+            </div>
+            <p class="muted small">Estos cambios solo organizan esta vista del navegador.</p>
+          </dialog>
+        </main>
+      </div>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/modulos/config.js"></script>
+    <script src="../js/modulos/util.js"></script>
+    <script src="../js/ui/preferences.js"></script>
+    <script src="../js/modulos/api.js"></script>
+    <script src="../js/ui/navegacion.js"></script>
+    <script src="../js/modulos/lecturas.js"></script>
+    <script src="../js/paginas/sensores.js"></script>
+    <script src="../js/ui/app.js"></script>
+  </body>
+</html>
