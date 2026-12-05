@@ -169,7 +169,7 @@ La lista de exigencias reúne las condiciones que tiene que cumplir el sistema y
 
 La función global consiste en monitorear condiciones y gestionar el riego por zonas. La caja negra representa intercambios de materia, energía e información sin anticipar la solución interna.
 
-![Figura 1. Caja negra con flujos de materia, energía e información](../../../Recursos/Im%C3%A1genes/figura_01.png)
+![Figura 1. Caja negra con flujos de materia, energía e información](../../../Recursos/Im%C3%A1genes/CajaNegra.png)
 
 
 
@@ -193,7 +193,7 @@ Si una lectura es inválida, el sistema debe señalar la falla e inhibir una dec
 
 La función global se descompone en cinco dominios: interfaz, control, electrónica, mecánica y energía. La información adquirida en las zonas y en la central alimenta la decisión de riego. La orden de control acciona la bomba correspondiente, mientras la medición de caudal permite registrar el volumen suministrado.
 
-![Figura 2. Estructura de funciones](../../../Recursos/Im%C3%A1genes/figura_02.png)
+![Figura 2. Estructura de funciones](../../../Recursos/Im%C3%A1genes/EstructuradeFunciones.png)
 
 
 
