@@ -1,1 +1,3 @@
-Esta carpeta está diseñada para los talleres y otros archivos importantes del desarrollo del proyecto
+## Talleres y documentación del proyecto
+
+Esta carpeta reúne los talleres, actividades, documentos y archivos relevantes generados durante el desarrollo del sistema de riego automatizado. Su finalidad es organizar y documentar el proceso de diseño, investigación, planificación, implementación y validación del prototipo, facilitando el seguimiento de los avances y las decisiones tomadas por el Equipo 15 a lo largo del proyecto.
