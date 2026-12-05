@@ -193,7 +193,7 @@ Si una lectura es inválida, el sistema debe señalar la falla e inhibir una dec
 
 La función global se descompone en cinco dominios: interfaz, control, electrónica, mecánica y energía. La información adquirida en las zonas y en la central alimenta la decisión de riego. La orden de control acciona la bomba correspondiente, mientras la medición de caudal permite registrar el volumen suministrado.
 
-![Figura 2. Estructura de funciones](../../../Recursos/Im%C3%A1genes/EstructuradeFunciones.png)
+![Figura 2. Estructura de funciones](../../../Recursos/Im%C3%A1genes/Estructura de funciones.png)
 
 
 
